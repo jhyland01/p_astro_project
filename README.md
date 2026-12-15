@@ -6,6 +6,15 @@
 
 Exploring the effect of using the probability of astrophysical origin as a thresholding statistic on the expected rate of detections and their purity.
 
+## Architecture
+
+![Hierarchical GWTC-3 gravitational-wave population and P_astro thresholding pipeline](docs/diagrams/p_astro_inference_pipeline.svg)
+
+To regenerate this diagram locally:
+```console
+python3 docs/generate_diagrams.py
+```
+
 ## Installation instructions
 
 This project only needs installed as a package if you wish to run tests, the .py files can be run without any installation.
